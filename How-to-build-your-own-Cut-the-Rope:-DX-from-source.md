@@ -1,3 +1,9 @@
+This is a **beginner-friendly guide** to help you build *Cut the Rope: DX* from source.
+
+It walks you through cloning the repository, setting up the required tools, and compiling the game step by step.
+
+No prior experience with .NET or GitHub is required—just some patience and disk space 💾.
+
 > [!NOTE]
 > We do not provide support for custom builds. If you choose to build from source, you are on your own.
 > 
@@ -7,10 +13,10 @@
 
 ### Prerequisites
 
-- At least **100 GB** of free storage.
+- 💾 At least **100 GB** of free storage
+- ⏳ **30+ minutes** of your time
 - Install **GitHub Desktop**: <https://desktop.github.com/download/>
 - Install the **.NET SDK**: <https://dotnet.microsoft.com/en-us/download>
-- **30+ minutes** of your time ⏳
 
 ### Getting the source code
 
