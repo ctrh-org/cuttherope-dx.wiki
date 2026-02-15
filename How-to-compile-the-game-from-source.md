@@ -76,8 +76,15 @@ No prior experience with .NET or GitHub is required—just some patience and dis
 
 ## Testing new features
 
-To test new features that are in development, you can click on the "Current branch" and select on any of the branches in either "Recent branches" or "Other branches".
+To try out features that are still in development, click **“Current branch”** and select any branch listed under **“Recent branches”** or **“Other branches”**.
 
 <img width="50%" alt="Branch switching" src="https://github.com/user-attachments/assets/67a7606f-236f-4704-bc85-8c8a54030622" />
 
-Then rebuild the game by following the "Build time" section.
+After switching branches, rebuild the game by following the **“Build time”** section.
+
+## Updating the source
+
+When new commits are pushed to the repository, the **“Fetch origin”** button will change to **“Pull origin”**.
+Click it to download the latest updates.
+
+You can also click **“Fetch origin”** manually at any time to check for new changes.
