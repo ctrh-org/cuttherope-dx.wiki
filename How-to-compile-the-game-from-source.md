@@ -42,7 +42,7 @@ No prior experience with .NET or GitHub is required—just some patience and dis
 
     <img width="55%" alt="Repository cloned" src="https://github.com/user-attachments/assets/7a63cc23-1700-45fb-adbd-18f18e9751f2" />
 
-### Build time
+### Compiling the game
 
 - In GitHub Desktop, right-click **“Current repository”** and select the option under **“View on GitHub”**:
 
@@ -80,7 +80,7 @@ To try out features that are still in development, click **“Current branch”*
 
 <img width="50%" alt="Branch switching" src="https://github.com/user-attachments/assets/67a7606f-236f-4704-bc85-8c8a54030622" />
 
-After switching branches, rebuild the game by following the **“Build time”** section.
+After switching branches, rebuild the game by following the **“Compiling the game”** section.
 
 ## Updating the source
 
