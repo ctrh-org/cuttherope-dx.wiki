@@ -23,24 +23,24 @@ No prior experience with .NET or GitHub is required—just some patience and dis
 - Go to the repository: <https://github.com/yell0wsuit/cuttherope-dx/>
 - Click the green **“Code”** button, then select **“Open with GitHub Desktop”**.
 
-    <img width="547" height="500" alt="Code and Open with GitHub Desktop location" src="https://github.com/user-attachments/assets/450d84b6-1a83-479a-bb03-876ed408333a" />
+    <img width="35%" alt="Code and Open with GitHub Desktop location" src="https://github.com/user-attachments/assets/450d84b6-1a83-479a-bb03-876ed408333a" />
 
 - If your browser asks *“This site is trying to open GitHub Desktop”*, click **Open**.
 
-    <img width="580" height="219" alt="Browser prompt" src="https://github.com/user-attachments/assets/a0e209fa-95c7-4e37-9999-8a7f69f380cd" />
+    <img width="35%" alt="Browser prompt" src="https://github.com/user-attachments/assets/a0e209fa-95c7-4e37-9999-8a7f69f380cd" />
 
 - GitHub Desktop will open and prompt you to choose a location to clone the repository.
   Select any folder you like, then click **Clone**.
 
-    <img width="517" height="322" alt="Clone dialog" src="https://github.com/user-attachments/assets/495a19f3-3fef-43d5-a5ca-1879a4c7b1e4" />
+    <img width="35%" alt="Clone dialog" src="https://github.com/user-attachments/assets/495a19f3-3fef-43d5-a5ca-1879a4c7b1e4" />
 
 - The cloning process may take a while, depending on your Internet speed.
 
-    <img width="580" height="313" alt="Cloning process" src="https://github.com/user-attachments/assets/cfcc891b-8999-4f3d-b209-d41c00881fc9" />
+    <img width="35%" alt="Cloning process" src="https://github.com/user-attachments/assets/cfcc891b-8999-4f3d-b209-d41c00881fc9" />
 
 - Once cloning is complete, you should see the repository listed in GitHub Desktop.
 
-    <img width="1220" height="559" alt="Repository cloned" src="https://github.com/user-attachments/assets/7a63cc23-1700-45fb-adbd-18f18e9751f2" />
+    <img width="55%" alt="Repository cloned" src="https://github.com/user-attachments/assets/7a63cc23-1700-45fb-adbd-18f18e9751f2" />
 
 ### Build time
 
@@ -49,7 +49,7 @@ No prior experience with .NET or GitHub is required—just some patience and dis
     - **Windows**: *Open in Command Prompt* or *Open in Terminal*
     - **macOS**: *Open in Terminal*
 
-    <img width="466" height="264" alt="Open in Terminal location" src="https://github.com/user-attachments/assets/0631378f-f233-461a-b5ab-9974397fc41c" />
+    <img width="35%" alt="Open in Terminal location" src="https://github.com/user-attachments/assets/0631378f-f233-461a-b5ab-9974397fc41c" />
 
 - A terminal window will open. Run the following command:
 
@@ -59,7 +59,7 @@ No prior experience with .NET or GitHub is required—just some patience and dis
 
 - The first build may take some time. Wait until you see **“Build succeeded”**.
 
-    <img width="572" height="123" alt="Build command in terminal window" src="https://github.com/user-attachments/assets/1e693f95-657e-43db-bca5-2b032ecc8467" />
+    <img width="35%" alt="Build command in terminal window" src="https://github.com/user-attachments/assets/1e693f95-657e-43db-bca5-2b032ecc8467" />
 
 - Return to GitHub Desktop, right-click **“Current repository”**, and select **“Show/Reveal in …”**:
 
