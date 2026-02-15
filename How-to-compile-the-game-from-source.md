@@ -13,7 +13,7 @@ No prior experience with .NET or GitHub is required—just some patience and dis
 
 ### Prerequisites
 
-- 💾 At least **100 GB** of free storage
+- 💾 At least **5-10 GB** of free storage
 - ⏳ **30+ minutes** of your time
 - Install **GitHub Desktop**: <https://desktop.github.com/download/>
 - Install the **.NET SDK**: <https://dotnet.microsoft.com/en-us/download>
