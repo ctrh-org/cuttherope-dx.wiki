@@ -73,3 +73,11 @@ No prior experience with .NET or GitHub is required—just some patience and dis
     ```
 
 - You will find the **CutTheRope-DX executable** ready to run 🎉
+
+## Testing new features
+
+To test new features that are in development, you can click on the "Current branch" and select on any of the branches in either "Recent branches" or "Other branches".
+
+<img width="50%" alt="Branch switching" src="https://github.com/user-attachments/assets/67a7606f-236f-4704-bc85-8c8a54030622" />
+
+Then rebuild the game by following the "Build time" section.
