@@ -47,7 +47,7 @@ Reports without sufficient detail may be difficult to investigate.
 
 Yes! Contributions are welcome, especially from those with C# experience. Please read the [CONTRIBUTING.md](https://github.com/yell0wsuit/cuttherope-dx/blob/main/CONTRIBUTING.md) before getting started.
 
-## Can I add custom Om Nom animations, candies, ropes, or other assets to *DX*?
+## Can I open a PR to add custom Om Nom animations, candies, ropes, or other assets to *DX*?
 
 No. Custom or user-generated assets are not allowed in *Cut the Rope: DX*. If you wish to experiment with custom contents, you will need to modify the project yourself.
 
