@@ -20,13 +20,17 @@ We **do not** provide mirrors or alternative download links. Please be cautious 
 
 ## How do I install it?
 
-Download the latest release, extract the archive, and double-click on `CutTheRope-DX` to start the game.
+Download the latest release, extract the archive, then double-click on `CutTheRope-DX` to start the game.
 
-For help with extracting 7Z file, you can install [7-Zip](https://www.7-zip.org/).
+If you need help extracting the .7z file, you can install 7-Zip from https://www.7-zip.org/.
 
-## Which operating systems are supported?
+The following operating systems are officially supported:
 
-*Cut the Rope: DX* supports Windows 10 and later, macOS and Linux.
+- Windows 10 and later
+- macOS 15+ (Sonoma)
+- The latest version of major Linux distributions
+
+There have been reports of *Cut the Rope: DX* running on older operating systems (for example, Windows 7). However, these are not officially supported, and we do not guarantee a smooth experience on older OS versions.
 
 ## I found a bug. How do I report it?
 
