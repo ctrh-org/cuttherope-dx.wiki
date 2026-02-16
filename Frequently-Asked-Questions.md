@@ -24,6 +24,8 @@ Download the latest release, extract the archive, then double-click on `CutTheRo
 
 If you need help extracting the .7z file, you can install 7-Zip from https://www.7-zip.org/.
 
+## Which operating systems are supported?
+
 The following operating systems are officially supported:
 
 - Windows 10 and later
