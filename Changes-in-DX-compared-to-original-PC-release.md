@@ -1,13 +1,13 @@
 Below is a list of changes compared to original PC release. The list is not exhaustive as of now.
 
 - Game's sprites now use [TexturePacker](https://www.codeandweb.com/texturepacker) JSON Array format.
-- Half candies are no longer able to merge after either of them is broken.
+- Half candies can no longer merge if either one has been broken.
 - Game's save data is now in JSON format instead of binary.
-- Game's pump flow visual effect now accurately reflect its hit box.
+- The pump flow visual effect now accurately reflects its hitbox.
 - Tutorial text in level 1-2 is no longer disabled.
-- Christmas theme will take place during December and January.
-- Scrolling can be used with mouse wheel.
-- Game now uses new font system, which has better support for more and dynamic characters.
-- Box data is handled through a separate file instead of in game's code.
-- Inactive spider now moves with movable hook.
-- Spider now properly grabs half candy instead of full candy.
+- The Christmas theme is active during December and January.
+- Scrolling can now be done using the mouse wheel.
+- The game now uses a new font system with better support for dynamic and extended character sets.
+- Box data is now handled through a separate file instead of being hard-coded.
+- Inactive spiders now move along with movable hooks.
+- Spiders now correctly grab half candies instead of full candy.
