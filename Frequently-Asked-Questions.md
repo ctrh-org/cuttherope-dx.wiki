@@ -49,7 +49,7 @@ Yes! Contributions are welcome, especially from those with C# experience. Please
 
 ## Can I open a PR to add custom Om Nom animations, candies, ropes, or other assets to *DX*?
 
-No. Custom or user-generated assets are not allowed in *Cut the Rope: DX*. If you wish to experiment with custom contents, you will need to modify the project yourself.
+No. Custom or user-generated assets are out of scope for *Cut the Rope: DX*. For experimentation with custom content, please fork the project and make your own modifications.
 
 ## Will you add more languages like in *H5DX* or mobile versions?
 
