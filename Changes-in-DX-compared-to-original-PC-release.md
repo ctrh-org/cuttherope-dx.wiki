@@ -11,3 +11,4 @@ Below is a list of changes compared to original PC release. The list is not exha
 - Box data is now handled through a separate file instead of being hard-coded.
 - Inactive spiders now move along with movable hooks.
 - Spiders now correctly grab half candies instead of full candy.
+- Full screen now works with save data.
