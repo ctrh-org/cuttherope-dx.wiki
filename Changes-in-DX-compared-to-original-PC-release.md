@@ -1,6 +1,7 @@
 Below is a list of changes compared to original PC release. The list is not exhaustive as of now.
 
 - Custom logo and credits.
+- More in-game music.
 - Game's sprites now use [TexturePacker](https://www.codeandweb.com/texturepacker) JSON Array format.
 - Half candies can no longer merge if either one has been broken.
 - Game's save data is now in JSON format instead of binary.
@@ -18,3 +19,5 @@ Below is a list of changes compared to original PC release. The list is not exha
 - `RW0` / `RC0` can be used alongside with `0,0` for path movement, instead of snapping to the top-left corner.
 - Built-in update checker.
 - Game scene is freezed after passing a level.
+- Smoother loading animation.
+- Rope stress sound effects now correctly reflect the rope’s stress level.
