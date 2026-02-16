@@ -17,3 +17,4 @@ Below is a list of changes compared to original PC release. The list is not exha
 - Bouncer skip is disabled to prevent candy phasing through it.
 - `RW0` / `RC0` can be used alongside with `0,0` for path movement, instead of snapping to the top-left corner.
 - Built-in update checker.
+- Game scene is freezed after passing a level.
