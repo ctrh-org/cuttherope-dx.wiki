@@ -1,4 +1,4 @@
-Below is a list of changes compared to original PC release. The list is not exhaustive as of now.
+Below is a list of changes compared to the original PC release. This list is not exhaustive and will be expanded over time.
 
 - Custom logo and credits.
 - More in-game music.
