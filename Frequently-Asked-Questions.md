@@ -61,10 +61,6 @@ New languages depend on community interest and support. Any new translation must
 
 Yes. A dedicated settings page is planned, but this feature is not a current priority.
 
-## Will you add more box packs (Cheese, Pillow, Mechanical Box)?
-
-~~There are currently no plans to add these box packs. Doing so would require significant reverse engineering of the original game, which takes time and effort.~~ We did it.
-
 ## Will the game include a video section?
 
 Possibly. If YouTube embeds can be integrated cleanly, we may consider it. However, this is not part of the current roadmap.
@@ -76,3 +72,41 @@ We plan to add a "nested box" system that allows both games to be played as pack
 ## Can you add a custom level manager for testing levels?
 
 Yes, this is a planned idea, but it is not currently on the roadmap.
+
+## Q&A for rope and candy same X position
+
+### Q: Why setting rope and candy at the same X position make physics wonky?
+
+A: When they line up vertically, the rope starts as a perfectly straight vertical line. The physics engine has trouble figuring out which way the rope should swing—left or right—so it picks an arbitrary diagonal direction, conflicting with game's gravity and other physics.
+The solution is ***don't place the rope hook directly above or below the candy*** (same X position).
+
+### Q: Can it be fixed in the game code?
+
+A: Technically yes, but it's a tradeoff. The engine could use smarter fallbacks, but that adds complexity for an edge case that's trivially avoided by offsetting the X position a few pixels. It's what 1_1.xml literally does.
+
+```
+<candy x="158" ... />
+<grab x="159" ... />
+```
+
+## About other CTR games in DX
+
+### Q: Will Time Travel content be included in DX?
+
+A: Well yes and no. Yes, if you’re referring to the *Burger King* web version, where the only mechanics are two candies and two Om Noms.
+No, if you’re referring to the mobile/Famobi version. That version is not decompilable to begin with.
+
+### Q: What about Cut the Rope: Magic and Cut the Rope 2 in DX?
+
+A: Don't even think about it. These games are fundamentally different from the original Cut the Rope, and they are not decompilable. Even if decompilation were possible, they would belong in entirely separate packages, not DX.
+
+### Q: How come Cheese, Pillow, and Mechanical Boxes can be ported, but Time Travel can’t?
+
+A: Because those boxes originate from the Famobi version and are written in JavaScript, which is at least readable.
+More importantly, the Famobi version closely resembles the original Internet Explorer web version, allowing us to map similarities and locate the relevant code paths for Cheese, Pillow, and Mechanical Boxes.
+
+Time Travel, however, does not exist in JavaScript form. Porting it would require reverse-engineering the entire codebase from scratch. With limited contributors and resources, understanding and re-implementing the Time Travel code is realistically near-impossible.
+
+## Q: Are there any plans to add Superpowers and Magnet power-ups in *Cut the Rope: DX*?
+
+A: No. These features are designed to be unlocked through real-money purchases or ads, while *Cut the Rope: DX* is a strictly **non-profit project**. Including paid power-ups could put the project at risk of being viewed as commercial competition, which may invite legal action from ZeptoLab. Additionally, power-ups fundamentally change the gameplay and reduce the original challenge and fun. For these reasons, power-ups ***will never be added*** to DX.
