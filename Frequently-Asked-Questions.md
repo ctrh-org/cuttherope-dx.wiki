@@ -20,7 +20,7 @@ We **do not** provide mirrors or alternative download links. Please be cautious 
 
 ## How do I install it?
 
-Download the latest release, extract the archive, and double-click on `CutTheRope-DX.exe` to start the game.
+Download the latest release, extract the archive, and double-click on `CutTheRope-DX` to start the game.
 
 For help with extracting 7Z file, you can install [7-Zip](https://www.7-zip.org/).
 
