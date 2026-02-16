@@ -12,3 +12,4 @@ Below is a list of changes compared to original PC release. The list is not exha
 - Inactive spiders now move along with movable hooks.
 - Spiders now correctly grab half candies instead of full candy.
 - The fullscreen preference is now correctly saved and restored on launch.
+- Bouncer skip is disabled to prevent candy phasing through it.
