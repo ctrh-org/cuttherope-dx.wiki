@@ -23,4 +23,5 @@ Please keep your projects safe, respectful, and enjoyable for everyone. Creativi
 ## No community alienation
 
 We do not support DX derivatives that aim to divide or alienate the community. If your goal is to promote your version as “DX but better” in a way that pulls people away from the original project, that goes against the spirit of what we’re building here.
+
 We encourage creativity and experimentation, just not in a way that creates rivalry or unnecessary division within the DX community.
