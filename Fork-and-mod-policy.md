@@ -1,4 +1,4 @@
-First of all, thank you for playing DX. This is a passion project for everyone on the Cut the Rope Home team, and we truly appreciate the support from the community.
+First of all, thank you for playing _Cut the Rope: DX_. This is a passion project for everyone on the _Cut the Rope Home_ team, and we truly appreciate the support from the community.
 
 As the project grows, more people may want to mod it, remix it, or experiment with their own ideas. We absolutely understand the creative spirit behind that. However, we do have some important guidelines for DX-based projects.
 
