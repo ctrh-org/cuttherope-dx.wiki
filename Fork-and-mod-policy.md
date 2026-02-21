@@ -11,6 +11,7 @@ Any mod or fork based on DX must clearly credit the original project and/or team
 ## No harmful or inappropriate content
 
 You may not add harmful, grotesque, or controversial content, including but not limited to:
+
 - NSFW or sexual content
 - Self-harm or suicide themes
 - Terrorism
