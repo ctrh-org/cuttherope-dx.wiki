@@ -102,6 +102,12 @@ Technically yes, but it's a tradeoff. The engine could use smarter fallbacks, bu
 Well yes and no. Yes, if you’re referring to the *Burger King* web version, where the only mechanics are two candies and two Om Noms.
 No, if you’re referring to the mobile/Famobi version. That version is not decompilable to begin with.
 
+### I see that decompiled iOS code for _Time Travel_ might help...?
+
+Not really. _Time Travel_ uses a completely different animation system. Instead of the classic sprite-swap approach used in DX, it relies on Flash-style animations.
+
+There have been attempts to make Flash animation coordinates work with DX, but they have not gone well so far. Without a proper implementation of the Flash animation system, bringing _Time Travel_ content into DX remains out of the question.
+
 ### What about _Cut the Rope: Magic_ and _Cut the Rope 2_ in DX?
 
 Don't even think about it. These games are fundamentally different from the original Cut the Rope, and they are not decompilable. Even if decompilation were possible, they would belong in entirely separate packages, not DX.
