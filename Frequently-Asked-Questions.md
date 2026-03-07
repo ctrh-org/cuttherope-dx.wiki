@@ -122,3 +122,10 @@ Time Travel, however, does not exist in JavaScript form. Porting it would requir
 ## Are there any plans to add Superpowers and Magnet power-ups in *Cut the Rope: DX*?
 
 No. These features are designed to be unlocked through real-money purchases or ads, while *Cut the Rope: DX* is a strictly **non-profit project**. Including paid power-ups could put the project at risk of being viewed as commercial competition, which may invite legal action from ZeptoLab. Additionally, power-ups fundamentally change the gameplay and reduce the original challenge and fun. For these reasons, power-ups ***will never be added*** to DX.
+
+# What is the estimated time of arrival (ETA) for this feature/fix? I can’t wait for it to be merged!
+
+We generally avoid giving ETAs for specific features or bug fixes, as it can feel like setting a deadline that we must meet. This project is developed by volunteers in their spare time, so we ask for your patience.
+
+If you would like to try a new feature or fix before it is merged into the main branch, we have also written a guide on how to build the game yourself:
+https://github.com/yell0wsuit/cuttherope-dx/wiki/How-to-compile-the-game-from-source
