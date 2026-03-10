@@ -103,7 +103,7 @@ Probably, since we now have proper Flash animation implementation in DX. We plan
 
 ### What about _Cut the Rope: Magic_ and _Cut the Rope 2_ in DX?
 
-Don't even think about it. These games are fundamentally different from the original Cut the Rope, and they are not decompilable. Even if decompilation were possible, they would belong in entirely separate packages, not DX.
+Don't even think about it. These games are fundamentally different from the original Cut the Rope. There is no guarantee that their frameworks, codebases, or mechanics are compatible with the original game.
 
 ### How come Cheese, Pillow, and Mechanical Boxes can be ported, but Time Travel can’t?
 
