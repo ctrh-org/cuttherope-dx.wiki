@@ -99,14 +99,7 @@ Technically yes, but it's a tradeoff. The engine could use smarter fallbacks, bu
 
 ### Will _Time Travel_ content be included in DX?
 
-Well yes and no. Yes, if you’re referring to the *Burger King* web version, where the only mechanics are two candies and two Om Noms.
-No, if you’re referring to the mobile/Famobi version. That version is not decompilable to begin with.
-
-### I see that decompiled iOS code for _Time Travel_ might help...?
-
-Not really. _Time Travel_ uses a completely different animation system. Instead of the classic sprite-swap approach used in DX, it relies on Flash-style animations.
-
-There have been attempts to make Flash animation coordinates work with DX, but they have not gone well so far. Without a proper implementation of the Flash animation system, bringing _Time Travel_ content into DX remains out of the question.
+Probably, since we now have proper Flash animation implementation in DX. We plan to include both the *Burger King* web version—where the only mechanics are two candies and two Om Noms—and the mobile version, which features more objects than the BK one.
 
 ### What about _Cut the Rope: Magic_ and _Cut the Rope 2_ in DX?
 
