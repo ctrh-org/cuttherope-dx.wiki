@@ -105,13 +105,6 @@ Probably, since we now have proper Flash animation implementation in DX. We plan
 
 Don't even think about it. These games are fundamentally different from the original Cut the Rope. There is no guarantee that their frameworks, codebases, or mechanics are compatible with the original game.
 
-### How come Cheese, Pillow, and Mechanical Boxes can be ported, but Time Travel can’t?
-
-Because those boxes originate from the Famobi version and are written in JavaScript, which is at least readable.
-More importantly, the Famobi version closely resembles the original Internet Explorer web version, allowing us to map similarities and locate the relevant code paths for Cheese, Pillow, and Mechanical Boxes.
-
-Time Travel, however, does not exist in JavaScript form. Porting it would require reverse-engineering the entire codebase from scratch. With limited contributors and resources, understanding and re-implementing the Time Travel code is realistically near-impossible.
-
 ## Are there any plans to add Superpowers and Magnet power-ups in *Cut the Rope: DX*?
 
 No. These features are designed to be unlocked through real-money purchases or ads, while *Cut the Rope: DX* is a strictly **non-profit project**. Including paid power-ups could put the project at risk of being viewed as commercial competition, which may invite legal action from ZeptoLab. Additionally, power-ups fundamentally change the gameplay and reduce the original challenge and fun. For these reasons, power-ups ***will never be added*** to DX.
