@@ -29,10 +29,12 @@ If you need help extracting the .7z file, you can install 7-Zip from https://www
 The following operating systems are officially supported:
 
 - Windows 10 and later
-- macOS 15+ (Sonoma)
+- macOS 15+ (Sequoia), Apple Silicon chip
 - The latest version of major Linux distributions
 
 There have been reports of *Cut the Rope: DX* running on older operating systems (for example, Windows 7). However, these are not officially supported, and we do not guarantee a smooth experience on older OS versions.
+
+The game is available only for **64-bit operating systems**. 32-bit systems are not supported, as the tools used to build _DX_ do not provide 32-bit targets. We also strongly recommend upgrading to a 64-bit system if possible, since 32-bit platforms have been considered deprecated for many years.
 
 ## I found a bug. How do I report it?
 
