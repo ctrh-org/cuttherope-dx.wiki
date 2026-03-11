@@ -30,7 +30,7 @@ The following operating systems are officially supported:
 
 - Windows 10 and later
 - macOS 15+ (Sequoia), Apple Silicon chip
-- The latest version of major Linux distributions
+- The latest version of major Linux distributions (Ubuntu, Linux Mint, etc.)
 
 There have been reports of *Cut the Rope: DX* running on older operating systems (for example, Windows 7). However, these are not officially supported, and we do not guarantee a smooth experience on older OS versions.
 
