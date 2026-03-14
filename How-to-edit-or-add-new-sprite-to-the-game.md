@@ -10,9 +10,9 @@ content/
 └── my_texture.png       # PNG
 ```
 
-## Step-by-step: Adding a new texture
+## Adding a new texture
 
-### 1. Export from TexturePacker
+### Export from TexturePacker
 
 In TexturePacker:
 
@@ -32,7 +32,7 @@ You can also visit <https://free-tex-packer.com/app/> for packing sprites online
 
 **File naming is critical:** The JSON and XNB must share the same base name (e.g., `obj_candy_02.json` and `obj_candy_02.png`)
 
-### 2. Add resource name constant
+### Add resource name constant
 
 For image/texture, add a new constant to `Resources.Img` class in `Resources.cs`.
 
@@ -52,7 +52,7 @@ public static class Resources
 > - The string constant value must match your JSON and PNG filenames (`my_new_texture.json` + `my_new_texture.png`)
 > - Use the constant `Resources.Img.MyNewTexture` throughout your code
 
-### 3. Register the file in `content.mgcb`
+### Register the file in `content.mgcb`
 
 To make the PNG to be converted to XNB, add the following in `content.mgcb`:
 
