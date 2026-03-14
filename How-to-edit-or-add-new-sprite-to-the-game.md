@@ -99,13 +99,13 @@ Replace `my_new_texture.png` to your whatever the filename.
 ### "TexturePacker atlas is missing the frames block"
 
 - **Cause:** JSON format is invalid or unrecognized
-- **Fix:** Verify JSON is valid TexturePacker export; use JSON linter to check syntax
+- **Fix:** Verify the JSON file is valid. You can use a JSON linter to check syntax.
 
 ### Sprite displays but coordinates are wrong
 
 - **Cause:** Frame coordinates in JSON don't match actual sprite sheet
 - **Fix:**
-  - Re-export from TexturePacker with correct sprite sheet alignment
+  - Re-export with correct sprite sheet alignment
   - Make sure the sprite is not rotated
   - Make sure you reference the correct quad index (0-X)
 
