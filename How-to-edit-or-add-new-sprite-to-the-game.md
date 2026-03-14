@@ -18,7 +18,7 @@ In TexturePacker:
 
 1. Configure your sprite sheet
 2. Go to **File → Publish** or **Export**
-3. Select **JSON Hash** or **JSON Array** format (we recommend the JSON Array format)
+3. Select **JSON Array** format
 4. Save as `my_texture.json`
 5. Move both `my_texture.json` and `my_texture.png` to `content/` directory
 
@@ -26,7 +26,9 @@ You can also visit <https://free-tex-packer.com/app/> for packing sprites online
 
 > [!NOTE]
 > Always remember to **uncheck** "Allow rotation" option in TexturePacker
-> ![Allow rotation option location](images/texturepacker_allowrotation.png)
+> 
+> <img width="50%" alt="Allow rotation option location" src="https://github.com/user-attachments/assets/decc8588-d2d0-421d-b1e3-25c033ea7242" />
+
 
 **File naming is critical:** The JSON and XNB must share the same base name (e.g., `obj_candy_02.json` and `obj_candy_02.png`)
 
