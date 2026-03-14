@@ -10,7 +10,7 @@ content/images
 └── my_texture.png       # PNG
 ```
 
-## Editing a sprite
+## Editing a spritesheet
 
 ### Extract the quads
 
@@ -27,35 +27,27 @@ content/images
 
 <img width="30%" alt="Extracted quads" src="https://github.com/user-attachments/assets/d85dbb99-eeef-48be-bab8-d2de5a953f9b" />
 
-5. Edit the quads to your liking.
+5. Close the split dialog.
 
-6. After editing, pack those sprites back by putting them in the left panel. Then click the "Export" button on the right. It will produce a ZIP file.
+### Edit the quads
+
+Edit the quads to your liking. This depends on your artistic skills.
+
+### Pack the edited quads
+
+1. After editing, pack those sprites back by putting them in the left panel. Then click the "Export" button on the right. It will produce a ZIP file.
 
 <img width="60%" alt="Sprite packing" src="https://github.com/user-attachments/assets/e1a924d3-03af-4568-88fc-87028b619641" />
 
-7. Extract the ZIP file, and move the edited sprites with the corresponding JSON file to `content/images/`.
+2. Extract the ZIP file, and move the edited sprites with the corresponding JSON file to `content/images/`.
 
 ## Adding a new texture
 
-### Export from TexturePacker
+### Make your own sprites
 
-In TexturePacker:
+This part depends on your artistic skills.
 
-1. Configure your sprite sheet
-2. Go to **File → Publish** or **Export**
-3. Select **JSON Array** format
-4. Save as `my_texture.json`
-5. Move both `my_texture.json` and `my_texture.png` to `content/` directory
-
-You can also visit <https://free-tex-packer.com/app/> for packing sprites online.
-
-> [!NOTE]
-> Always remember to **uncheck** "Allow rotation" option in TexturePacker
-> 
-> <img width="50%" alt="Allow rotation option location" src="https://github.com/user-attachments/assets/decc8588-d2d0-421d-b1e3-25c033ea7242" />
-
-
-**File naming is critical:** The JSON and XNB must share the same base name (e.g., `obj_candy_02.json` and `obj_candy_02.png`)
+After making your own sprites, pack them by following the steps in the "Pack the edited quads" section.
 
 ### Add resource name constant
 
