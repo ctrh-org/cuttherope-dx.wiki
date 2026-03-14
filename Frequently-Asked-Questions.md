@@ -32,7 +32,7 @@ The following operating systems are officially supported:
 - macOS 15+ (Sequoia), Apple Silicon chip
 - The latest version of major Linux distributions (Ubuntu, Linux Mint, etc.)
 
-There have been reports of *Cut the Rope: DX* running on older operating systems (for example, Windows 7). However, these are not officially supported, and we do not guarantee a smooth experience on older OS versions.
+Old operating systems are not, and will not be officially supported.
 
 The game is available only for **64-bit operating systems**. 32-bit systems are not supported, as the tools used to build _DX_ do not provide 32-bit targets. We also strongly recommend upgrading to a 64-bit system if possible, since 32-bit platforms have been considered deprecated for many years.
 
