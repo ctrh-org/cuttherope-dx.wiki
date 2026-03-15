@@ -47,9 +47,9 @@ Edit the quads as you please. This step depends on your artistic skills.
 
 ### Make your own sprites
 
-This part depends on your artistic skills.
+Create your own sprites first. Again, this step depends on your artistic skills.
 
-After making your own sprites, pack them by following the steps in the "Pack the edited quads" section.
+After creating the sprites, pack them by following the steps in the “Pack the edited quads” section.
 
 ### Add resource name constant
 
@@ -68,12 +68,12 @@ public static class Resources
 
 > [!WARNING]
 >
-> - The string constant value must match your JSON and PNG filenames (`my_new_texture.json` + `my_new_texture.png`)
-> - Use the constant `Resources.Img.MyNewTexture` throughout your code
+> - The string constant value must match your JSON and PNG filenames (`my_new_texture.json` + `my_new_texture.png`) without extension.
+> - Use the constant `Resources.Img.MyNewTexture` throughout your code.
 
 ### Register the file in `content.mgcb`
 
-To make the PNG to be converted to XNB, add the following in `content.mgcb`:
+Add the following in `content.mgcb`:
 
 ```
 #begin images/my_new_texture.png
@@ -89,7 +89,7 @@ To make the PNG to be converted to XNB, add the following in `content.mgcb`:
 /build:images/my_new_texture.png
 ```
 
-Replace `my_new_texture.png` to your whatever the filename.
+Replace `my_new_texture.png` with your actual filename.
 
 ## Troubleshooting
 
