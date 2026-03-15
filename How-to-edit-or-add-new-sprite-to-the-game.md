@@ -1,4 +1,6 @@
-The project now supports **TexturePacker JSON atlases**. The parser automatically extracts sprite frame coordinates from the JSON metadata.
+The TexturePacker JSON atlas format, introduced in [PR #10](https://github.com/yell0wsuit/cuttherope-dx/pull/10), is a newer and improved format that makes sprite modding easier compared to the former custom XML format. The game’s parser automatically extracts sprite frame coordinates from the JSON metadata.
+
+This guide will walk you through editing existing sprites and adding your own sprites to the game.
 
 ## File structure
 
