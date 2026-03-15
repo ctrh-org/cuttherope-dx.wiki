@@ -18,14 +18,14 @@ content/images
 
 1. Go to <https://free-tex-packer.com/app/>.
 
-2. Click on the "Split sheet" button.
+2. Click the "Split sheet" button.
 <img width="50%" alt="Split sheet button" src="https://github.com/user-attachments/assets/05cc06fa-cda2-4200-9aa6-0dc5bb3637f6" />
 
-3. Put the PNG file in the "Texture" section, and its corresponding JSON in the "Data file" section.
+3. Place the PNG file in the “Texture” section, and its corresponding JSON file in the “Data file” section.
 
 <img width="50%" alt="Sprite sheet split" src="https://github.com/user-attachments/assets/967b4430-d770-490a-8e56-44b1c4fed2f3" />
 
-4. Click the "Split" button. It will produce a zip file that contains the extracted quads. Extract it.
+4. Click the “Split” button. A ZIP file containing the extracted quads will be generated. Extract the ZIP file.
 
 <img width="30%" alt="Extracted quads" src="https://github.com/user-attachments/assets/d85dbb99-eeef-48be-bab8-d2de5a953f9b" />
 
@@ -33,15 +33,15 @@ content/images
 
 ### Edit the quads
 
-Edit the quads to your liking. This depends on your artistic skills.
+Edit the quads as you please. This step depends on your artistic skills.
 
 ### Pack the edited quads
 
-1. After editing, pack those sprites back by putting them in the left panel. Then click the "Export" button on the right. It will produce a ZIP file.
+1. After editing, repack the sprites by dragging them into the left panel. Then click the “Export” button on the right. This will produce a ZIP file.
 
 <img width="60%" alt="Sprite packing" src="https://github.com/user-attachments/assets/e1a924d3-03af-4568-88fc-87028b619641" />
 
-2. Extract the ZIP file, and move the edited sprites with the corresponding JSON file to `content/images/`.
+2. Extract the ZIP file, and move the edited sprites along with the corresponding JSON file into `content/images/`.
 
 ## Adding a new texture
 
