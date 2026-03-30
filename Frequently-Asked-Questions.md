@@ -101,7 +101,7 @@ Technically yes, but it's a tradeoff. The engine could use smarter fallbacks, bu
 
 ### Will _Time Travel_ content be included in DX?
 
-Probably, since we now have proper Flash animation implementation in DX. We plan to include both the *Burger King* web version—where the only mechanics are two candies and two Om Noms—and the mobile version, which features more objects than the BK one.
+Probably, since we now have proper Flash animation implementation in DX. We plan to include both the *Burger King* web version—where the only mechanics are two candies and two Om Noms—and the mobile version, which features more objects than the BK one. However, don't expect it coming to DX anytime soon as Time Travel codebase is more complex.
 
 ### What about _Cut the Rope: Magic_ and _Cut the Rope 2_ in DX?
 
