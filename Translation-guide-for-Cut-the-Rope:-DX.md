@@ -29,9 +29,7 @@ To start translating, visit our official translation project: <https://crowdin.c
 - Use slang, inappropriate language, or inject personal opinions, political messages or ideologies into translations.
 - Translate word-for-word without considering context.
 - Provide wordy or unnatural translations.
-- Use machine or AI translation, especially for:
-  - mass translation
-  - languages you are not fluent in
+- Use machine or AI translation without thorough human review, especially for bulk translation or languages you are not fluent in.
 - Modify approved translations without prior discussion.
 - Submit translations with unresolved issues (grammar, spelling, formatting, etc.).
 
