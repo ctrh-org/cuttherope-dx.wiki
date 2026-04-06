@@ -1,26 +1,34 @@
 Thank you for your interest in contributing! Please take a moment to review this guide before submitting translations.
 
 > [!NOTE]
-> This guide is not exhaustive. Project practices may evolve, and new situations may arise. When in doubt, feel free to ask questions or open an issue for clarification.
+> This guide is not exhaustive, and may be updated over time. Project practices may evolve, and new situations may arise.
+> 
+> When in doubt, feel free to [open a discussion](https://github.com/yell0wsuit/cuttherope-dx/discussions) for clarification. Do not open an issue, as issues are reserved for bug reports.
 
-## What you should do
+To start translating, visit our official translation project: <https://crowdin.com/project/cuttherope-dx>
 
-- Use English as the source language.
-- Be fluent in both English and the target language, with a good understanding of context and terminology.
+## Before you start
+
+- All translations should be based on the English source strings.
+- You should be fluent in both English and the target language, with a good understanding of context and terminology.
+
+## Guidelines
+
 - Ensure translations are accurate, neutral, and respectful.
 - Preserve the original meaning and intent of the source text.
+- Match the family-friendly tone of the original—avoid overly formal or stiff phrasing.
 - Use clear, concise, and natural language that is easy to understand.
 - Follow the glossary to ensure consistent translation of key terms.
-- Preserve placeholders, formatting, and special characters (e.g., `{0}`, `%s`, line breaks).
-- If a line is too long, use `\n` to break it into multiple lines where appropriate.
 - Keep terminology consistent across the project.
+- Preserve placeholders, formatting, and special characters (e.g., `{0}`, `%s`, line breaks).
+- If a string is too long for its UI context, use `\n` to break it into multiple lines where appropriate. Refer to attached screenshots in Crowdin for layout reference, or test locally by replacing the the `en.json` file.
+- If a source string is unclear or missing context, flag it in the Crowdin comments rather than guessing.
 
 ## What you MUST NOT do
 
-- Use slang, inappropriate language, or inject personal opinions or ideologies into translations.
-- Provide wordy or unnatural translations.
+- Use slang, inappropriate language, or inject personal opinions, political messages or ideologies into translations.
 - Translate word-for-word without considering context.
-- Use machine translation without human review.
-- Modify official translations without prior discussion.
-- Submit translations with issues (grammar, spelling, formatting, etc.).
-- Use machine or AI translation for languages you are not fluent in.
+- Provide wordy or unnatural translations.
+- Use machine or AI translation for languages you are not fluent in. Machine translation without thorough human review is not acceptable.
+- Modify approved translations without prior discussion.
+- Submit translations with unresolved issues (grammar, spelling, formatting, etc.).
