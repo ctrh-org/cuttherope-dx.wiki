@@ -32,3 +32,25 @@ To start translating, visit our official translation project: <https://crowdin.c
 - Use machine or AI translation for languages you are not fluent in. Machine translation without thorough human review is not acceptable.
 - Modify approved translations without prior discussion.
 - Submit translations with unresolved issues (grammar, spelling, formatting, etc.).
+
+## When will translations appear in the official release?
+
+Translations are included in the official release of *Cut the Rope: DX* only after they have been fully reviewed and approved.
+
+### Approval process
+
+To ensure quality and consistency, each translation must:
+
+- Be reviewed by at least two (2) proofreaders.
+  - For less widely used languages, one (1) proofreader may be sufficient.
+- Be marked as "approved" in Crowdin.
+
+Only approved translations are exported and included in the game.
+
+### What this means for contributors
+
+- Newly submitted translations will not appear immediately in the game.
+- They must go through the review process first.
+- If your translation is not yet visible, it likely means it is still awaiting review or approval.
+
+Thank you for your patience and for helping maintain high-quality translations!
