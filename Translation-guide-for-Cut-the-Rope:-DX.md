@@ -47,10 +47,4 @@ To ensure quality and consistency, each translation must:
 
 Only approved translations are exported and included in the game.
 
-### What this means for contributors
-
-- Newly submitted translations will not appear immediately in the game.
-- They must go through the review process first.
-- If your translation is not yet visible, it likely means it is still awaiting review or approval.
-
 Thank you for your patience and for helping maintain high-quality translations!
