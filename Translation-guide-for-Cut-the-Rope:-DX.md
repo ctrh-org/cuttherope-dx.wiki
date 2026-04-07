@@ -28,7 +28,7 @@ To start translating, visit our official translation project: <https://crowdin.c
 
 - Cast an upvote if you find a translation accurate and high-quality; otherwise, use a downvote.
 > [!WARNING]
-> Votes are public. Abuse of the voting system may result in removal from the project.
+> Votes are public, so use them wisely. Abuse of the voting system may result in removal from the project.
 - When commenting on a translation, English must be used to ensure clear communication across contributors.  
   You may include additional notes in your own language, but English should remain the primary language for all comments.
 
