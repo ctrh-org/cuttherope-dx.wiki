@@ -43,7 +43,7 @@ Edit the quads as you please. This step depends on your artistic skills.
 
 <img width="60%" alt="Sprite packing" src="https://github.com/user-attachments/assets/f84dcb0d-3e46-438f-a868-5e4e4f2af0b9" />
 
-On the right panel, set the texture name to whatever you want (for example, `mycustomsprite`), as it will be used as the output filename. Then click the **"Export"** button. This will generate files such as `mycustomsprite.json` and `mycustomsprite.png`. The JSON file contains the atlas data, while the PNG file contains the packed sprite sheet.
+On the right panel, set the texture name to whatever you want (for example, `mycustomsprite`), as it will be used as the output filename. Then click the **"Export"** button. If the texture name is `mycustomsprite`, the exported files will be `mycustomsprite.json` and `mycustomsprite.png`. The JSON file contains the atlas data, while the PNG file contains the packed sprite sheet.
 
 > [!Note]
 >
