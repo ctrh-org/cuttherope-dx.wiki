@@ -39,15 +39,17 @@ Edit the quads as you please. This step depends on your artistic skills.
 
 ### Pack the edited quads
 
-1. After editing, repack the sprites by dragging them into the left panel. Then click the “Export” button on the right. This will produce a ZIP file.
+1. After editing, repack the sprites by dragging them into the left panel.
 
-<img width="60%" alt="Sprite packing" src="https://github.com/user-attachments/assets/5f515a94-9b0a-4cfb-8172-ce1f7f8d4ffc" />
+<img width="60%" alt="Sprite packing" src="https://github.com/user-attachments/assets/f84dcb0d-3e46-438f-a868-5e4e4f2af0b9" />
+
+On the right panel, set the texture name to whatever you want (for example, `mycustomsprite`), as it will be used as the output filename. Then click the **"Export"** button. This will generate files such as `mycustomsprite.json` and `mycustomsprite.png`. The JSON file contains the atlas data, while the PNG file contains the packed sprite sheet.
 
 > [!Note]
 >
 > Make sure to uncheck the "Allow rotation" option. *DX* currently does not support rotated sprites.
 
-2. Extract the ZIP file, and move the edited sprites along with the corresponding JSON file into `content/images/`.
+2. Move the generated PNG file and its corresponding JSON file into `content/images/`.
 
 ## Adding a new texture
 
