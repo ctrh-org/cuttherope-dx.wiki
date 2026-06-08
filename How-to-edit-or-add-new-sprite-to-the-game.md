@@ -43,11 +43,13 @@ Edit the quads as you please. This step depends on your artistic skills.
 
 <img width="60%" alt="Sprite packing" src="https://github.com/user-attachments/assets/f84dcb0d-3e46-438f-a868-5e4e4f2af0b9" />
 
-On the right panel, set the texture name to whatever you want (for example, `mycustomsprite`), as it will be used as the output filename. Then click the **"Export"** button. If the texture name is `mycustomsprite`, the exported files will be `mycustomsprite.json` and `mycustomsprite.png`. The JSON file contains the atlas data, while the PNG file contains the packed sprite sheet.
+On the right panel, set the texture name to match the spritesheet you want to replace. For example, if you are editing `char_animations.png`, enter `char_animations` as the texture name (no extension). Then click the **"Export"** button.
 
-> [!Note]
+The exported files will use the same name (for example, `char_animations.json` and `char_animations.png`). The JSON file contains the atlas data, while the PNG file contains the packed sprite sheet.
+
+> [!NOTE]
 >
-> Make sure to uncheck the "Allow rotation" option. *DX* currently does not support rotated sprites.
+> Make sure to uncheck the **"Allow rotation"** option. *DX* currently does not support rotated sprites.
 
 2. Move the generated PNG file and its corresponding JSON file into `content/images/`.
 
