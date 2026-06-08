@@ -16,7 +16,7 @@ content/images
 
 ### Extract the quads
 
-1. Go to <https://free-tex-packer.com/app/>.
+1. Download [Free Tex Packer](https://github.com/odrick/free-tex-packer/releases/latest) and follow the on-screen instructions to install it. We recommend choosing the "Just me" option, as it installs the application to a portable folder for easier removal later.
 
 2. Click the "Split sheet" button.
 <img width="50%" alt="Split sheet button" src="https://github.com/user-attachments/assets/05cc06fa-cda2-4200-9aa6-0dc5bb3637f6" />
