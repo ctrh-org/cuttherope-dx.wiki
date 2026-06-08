@@ -27,7 +27,7 @@ content/images
 
 <img width="50%" alt="Sprite sheet split" src="https://github.com/user-attachments/assets/967b4430-d770-490a-8e56-44b1c4fed2f3" />
 
-4. Click the “Split” button, then select a destination folder for the extracted sprites. It will extract all sprite images into the selected folder.
+4. Click the “Split” button, then select a destination folder for the extracted sprites.
 
 <img width="30%" alt="Extracted quads" src="https://github.com/user-attachments/assets/d85dbb99-eeef-48be-bab8-d2de5a953f9b" />
 
