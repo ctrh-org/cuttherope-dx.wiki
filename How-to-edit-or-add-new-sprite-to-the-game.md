@@ -16,10 +16,12 @@ content/images
 
 ### Extract the quads
 
-1. Download [Free Tex Packer](https://github.com/odrick/free-tex-packer/releases/latest) and follow the on-screen instructions to install it. We recommend choosing the "Just me" option, as it installs the application to a portable folder for easier removal later.
+1. Download [Free Tex Packer](https://github.com/odrick/free-tex-packer/releases/latest) and follow the on-screen instructions to install it.  
+  We recommend choosing the "Just me" option, as it installs the application to a portable folder for easier removal later.
 
-2. Click the "Split sheet" button.
-<img width="50%" alt="Split sheet button" src="https://github.com/user-attachments/assets/05cc06fa-cda2-4200-9aa6-0dc5bb3637f6" />
+2. Click *Tool* > *Split sheet*.
+
+<img width="267" height="101" alt="image" src="https://github.com/user-attachments/assets/a4dec54a-1747-47a0-a90d-3d44e84222b9" />
 
 3. Place the PNG file in the “Texture” section, and its corresponding JSON file in the “Data file” section.
 
@@ -39,7 +41,11 @@ Edit the quads as you please. This step depends on your artistic skills.
 
 1. After editing, repack the sprites by dragging them into the left panel. Then click the “Export” button on the right. This will produce a ZIP file.
 
-<img width="60%" alt="Sprite packing" src="https://github.com/user-attachments/assets/e1a924d3-03af-4568-88fc-87028b619641" />
+<img width="60%" alt="Sprite packing" src="https://github.com/user-attachments/assets/5f515a94-9b0a-4cfb-8172-ce1f7f8d4ffc" />
+
+> [!Note]
+>
+> Make sure to uncheck the "Allow rotation" option. *DX* currently does not support rotated sprites.
 
 2. Extract the ZIP file, and move the edited sprites along with the corresponding JSON file into `content/images/`.
 
