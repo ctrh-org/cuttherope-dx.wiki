@@ -55,9 +55,15 @@ Reports without sufficient detail may be difficult to investigate.
 
 Yes! Contributions are welcome, especially from those with C# experience. Please read the [CONTRIBUTING.md](https://github.com/yell0wsuit/cuttherope-dx/blob/main/CONTRIBUTING.md) before getting started.
 
-## Can I open a PR to add custom Om Nom animations, candies, ropes, or other assets to *DX*?
+## Can I open a PR to add custom Om Nom animations, candies, ropes, or other assets in *DX*?
 
 No. Custom or user-generated assets are out of scope for *Cut the Rope: DX*. For experimentation with custom content, please fork the project and make your own modifications.
+
+## Can I open a PR to add custom mechanics in *DX*?
+
+No. *DX*'s goal is to preserve official *Cut the Rope* content and gameplay. Custom or unofficial mechanics are out of scope.
+
+Adding new mechanics would require coding work and agreement on what should or should not belong in *DX*, which can quickly become subjective. We recommend implementing custom mechanics in a fork instead.
 
 ## Will you add more languages like in *H5DX* or mobile versions?
 
