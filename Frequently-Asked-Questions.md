@@ -65,11 +65,15 @@ No. *DX*'s goal is to preserve official *Cut the Rope* content and gameplay. Cus
 
 Adding new mechanics would require coding work and agreement on what should or should not belong in *DX*, which can quickly become subjective. We recommend implementing custom mechanics in a fork instead.
 
-## Will you add more languages like in *H5DX* or mobile versions?
+## Will you add new languages, or update ones that are missing or mistranslated?
 
-Yes, additional languages are planned, but this is not a current priority.
+As of [PR #188](https://github.com/yell0wsuit/cuttherope-dx/pull/188), *DX* has added official languages from the mobile versions of *Cut the Rope*. However, some languages may still be missing newer *DX*-specific strings or need proofreading.
 
-New languages depend on community interest and support. Any new translation must be fully completed, tested, and properly proofread.
+Translation updates are handled through Crowdin:
+
+https://crowdin.com/project/cuttherope-dx/
+
+We welcome volunteer support. Any new or updated translation must be completed, tested in-game, and properly proofread before it can be included.
 
 ## Will you add custom key mappings, event toggles, or similar options?
 
