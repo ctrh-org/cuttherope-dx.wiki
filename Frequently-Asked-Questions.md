@@ -130,4 +130,4 @@ https://github.com/yell0wsuit/cuttherope-dx/wiki/How-to-compile-the-game-from-so
 
 ## Are there any plans to release *Cut the Rope: DX* on Android or iOS?
 
-No. *Cut the Rope: DX* was created as an enhancement of the original PC version and is intended to remain a PC-focused project. Releasing *DX* on mobile platforms could be viewed as direct competition with ZeptoLab's official mobile releases, which conflicts with the project's non-profit goals. For these reasons, *DX* will ***not*** be released on Android or iOS.
+No. *Cut the Rope: DX* was created as an enhancement of the original PC version and is intended to remain a PC-focused project. Releasing *DX* on mobile platforms could be viewed as direct competition with ZeptoLab's official mobile releases, which is potentially risky and could create legal concerns for the project. For these reasons, *DX* will ***not*** be released on Android or iOS.
