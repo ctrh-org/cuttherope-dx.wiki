@@ -119,7 +119,7 @@ We plan to port more objects from the mobile version of *Time Travel* soon.
 
 ### What about _Cut the Rope: Magic_ and _Cut the Rope 2_ in DX?
 
-Don't even think about it. These games look like Cut the Rope, but under the hood they are fundamentally different games, and that difference is the whole problem.
+Don't even think about it. These games look like *Cut the Rope*, but under the hood they are fundamentally different games, and that difference is the whole problem. *Cut the Rope 2* (and *Magic*) run on a completely different physics engine (Box2D) than the original Cut the Rope, which DX is built on. Nothing physics-related can be carried over, so bringing them to DX would mean building a whole new game from scratch.
 
 <details>
 <summary>See detailed reasons</summary>
