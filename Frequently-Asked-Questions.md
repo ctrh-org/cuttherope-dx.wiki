@@ -119,16 +119,16 @@ We plan to port more objects from the mobile version of *Time Travel* soon.
 
 ### What about _Cut the Rope: Magic_ and _Cut the Rope 2_ in DX?
 
-Don't even think about it. These games look like *Cut the Rope*, but under the hood they are fundamentally different games, and that difference is the whole problem. *Cut the Rope 2* (and *Magic*) run on a completely different physics engine (Box2D) than the original Cut the Rope, which DX is built on. Nothing physics-related can be carried over, so bringing them to DX would mean building a whole new game from scratch.
+Don't even think about it. These games look like *Cut the Rope*, but under the hood they are fundamentally different games, and that difference is the whole problem. *Cut the Rope 2* and *Cut the Rope: Magic* use [Box2D](https://box2d.org/), a completely different physics engine from the original *Cut the Rope* engine that DX is built on. As a result, none of their physics-related systems could simply be carried over. Bringing either game to DX would require rebuilding most of its gameplay and physics from scratch—effectively creating a new version of the game.
 
 <details>
-<summary>See detailed reasons</summary>
+<summary><strong>Click to see detailed reasons</strong></summary>
 
-Every Cut the Rope game needs a "physics engine"—the invisible math that decides how the rope swings, how the candy falls, and how everything bumps into everything else. The original Cut the Rope uses a small, custom-made physics engine that ZeptoLab wrote by hand specifically for that game. DX is an expansion of that engine.
+Every <em>Cut the Rope</em> game needs a "physics engine"—the invisible math that decides how the rope swings, how the candy falls, and how everything bumps into everything else. The original <em>Cut the Rope</em> uses a small, custom-made physics engine that ZeptoLab wrote by hand specifically for that game. DX is an expansion of that engine.
 
-Cut the Rope 2 threw that engine out and rebuilt the game on top of a completely different, general-purpose physics engine using [Box2D](https://box2d.org/). The ropes, the candy, gravity, collisions—none of it is calculated the same way anymore. It's a bit like two cars that look similar from the outside but one runs on electricity and the other on gasoline: you can't just unbolt the engine from one and drop it into the other. There are no shared parts to copy over.
+<em>Cut the Rope 2</em> threw that engine out and rebuilt the game on top of a completely different, general-purpose physics engine using [Box2D](https://box2d.org/). The ropes, the candy, gravity, collisions—none of it is calculated the same way anymore. It's a bit like two cars that look similar from the outside but one runs on electricity and the other on gasoline: you can't just unbolt the engine from one and drop it into the other. There are no shared parts to copy over.
 
-So "porting CTR2 into DX" isn't a matter of extra effort—there is essentially nothing physics-related that can be reused. Recreating Cut the Rope 2 properly would mean building a brand-new game from scratch, not extending DX. DX is, and will remain, the faithful expansion of the original Cut the Rope. The same reasoning applies to Cut the Rope: Magic, whose mechanics and structure are likewise built for a different game.
+So "porting CTR2 into DX" isn't a matter of extra effort—there is essentially nothing physics-related that can be reused. Recreating <em>Cut the Rope 2</em> properly would mean building a brand-new game from scratch, not extending DX. DX is, and will remain, the faithful expansion of the original <em>Cut the Rope</em>. The same reasoning applies to <em>Cut the Rope: Magic</em>, whose mechanics and structure are likewise built for a different game.
 
 "But DX already has some CTR2-style finger-trace effects!" Well, hate to break it to you, but those are purely cosmetic visual trails — perfectly safe to recreate. They're not gameplay mechanics at all!
 </details>
