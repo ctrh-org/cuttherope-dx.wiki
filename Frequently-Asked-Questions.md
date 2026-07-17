@@ -111,11 +111,26 @@ Technically yes, but it's a tradeoff. The engine could use smarter fallbacks, bu
 
 ### Will _Time Travel_ content be included in DX?
 
-Probably, since we now have proper Flash animation implementation in DX. We plan to include both the *Burger King* web version—where the only mechanics are two candies and two Om Noms—and the mobile version, which features more objects than the BK one. However, don't expect it coming to DX anytime soon as Time Travel codebase is more complex.
+Yes. Thanks to [PR #233](https://github.com/yell0wsuit/cuttherope-dx/pull/233), you can now have 2+ candies in DX, which makes it possible to build levels with 2 Om Noms and 2 candies.
+
+For PC physics, we use the physics from the web version of *Cut the Rope: Time Travel*. For mobile physics, we use the mobile version.
+
+We plan to port more objects from the mobile version of *Time Travel* soon.
 
 ### What about _Cut the Rope: Magic_ and _Cut the Rope 2_ in DX?
 
-Don't even think about it. These games are fundamentally different from the original Cut the Rope. There is no guarantee that their frameworks, codebases, or mechanics are compatible with the original game.
+Don't even think about it. These games look like Cut the Rope, but under the hood they are fundamentally different games, and that difference is the whole problem.
+
+<details>
+<summary>See detailed reasons</summary>
+Every Cut the Rope game needs a "physics engine"—the invisible math that decides how the rope swings, how the candy falls, and how everything bumps into everything else. The original Cut the Rope uses a small, custom-made physics engine that ZeptoLab wrote by hand specifically for that game. DX is an expansion of that engine.
+
+Cut the Rope 2 threw that engine out and rebuilt the game on top of a completely different, general-purpose physics engine using [Box2D](https://box2d.org/). The ropes, the candy, gravity, collisions—none of it is calculated the same way anymore. It's a bit like two cars that look similar from the outside but one runs on electricity and the other on gasoline: you can't just unbolt the engine from one and drop it into the other. There are no shared parts to copy over.
+
+So "porting CTR2 into DX" isn't a matter of extra effort—there is essentially nothing physics-related that can be reused. Recreating Cut the Rope 2 properly would mean building a brand-new game from scratch, not extending DX. DX is, and will remain, the faithful expansion of the original Cut the Rope. The same reasoning applies to Cut the Rope: Magic, whose mechanics and structure are likewise built for a different game.
+
+"But DX already has some CTR2-style finger-trace effects!" Well, hate to break it to you, but those are purely cosmetic visual trails — perfectly safe to recreate. They're not gameplay mechanics at all!
+</details>
 
 ## Are there any plans to add Superpowers and Magnet power-ups in *Cut the Rope: DX*?
 
