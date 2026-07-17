@@ -123,6 +123,7 @@ Don't even think about it. These games look like Cut the Rope, but under the hoo
 
 <details>
 <summary>See detailed reasons</summary>
+
 Every Cut the Rope game needs a "physics engine"—the invisible math that decides how the rope swings, how the candy falls, and how everything bumps into everything else. The original Cut the Rope uses a small, custom-made physics engine that ZeptoLab wrote by hand specifically for that game. DX is an expansion of that engine.
 
 Cut the Rope 2 threw that engine out and rebuilt the game on top of a completely different, general-purpose physics engine using [Box2D](https://box2d.org/). The ropes, the candy, gravity, collisions—none of it is calculated the same way anymore. It's a bit like two cars that look similar from the outside but one runs on electricity and the other on gasoline: you can't just unbolt the engine from one and drop it into the other. There are no shared parts to copy over.
