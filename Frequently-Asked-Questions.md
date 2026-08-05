@@ -1,153 +1,225 @@
-## What is *Cut the Rope: DX*?
+## What is _Cut the Rope: DX_?
 
-*Cut the Rope: DX* (Decompiled Extra) is a fan-made enhancement of the PC version of Cut the Rope, originally developed by ZeptoLab. This project aims to improve the original game's codebase, add new features, and enhance the overall gaming experience.
+_Cut the Rope: DX_ means _Decompiled Extra_. It is a fan-made enhancement of the original PC version of _Cut the Rope_.
 
-This project is part of the *[Cut the Rope Home](https://ctrhome.github.io/)* fan initiative and is led by @yell0wsuit.
+ZeptoLab developed the original game. The _DX_ project improves the original code, adds features, and improves the game experience.
 
-> [!note]
-> This project is not, and will never be affiliated with or endorsed by ZeptoLab. All rights to the original game and its assets belong to ZeptoLab.
+The project is part of the _[Cut the Rope Home](https://ctrhome.github.io/)_ fan project. @yell0wsuit leads the project.
 
-## Where can I get it?
+> [!NOTE]
+> ZeptoLab does not sponsor, approve, or support this project.
+>
+> ZeptoLab owns all rights to the original game and its assets.
 
-Download the latest release from the [Releases page](https://github.com/yell0wsuit/cuttherope-dx/releases).
+## Where can I download the game?
 
-The **only official distribution sources** for *Cut the Rope: DX* are:
+Download the latest version from the [Releases page](https://github.com/yell0wsuit/cuttherope-dx/releases).
 
-- :point_right: <https://github.com/yell0wsuit/cuttherope-dx>
-- :point_right: <https://ctrhome.github.io/>
+The following websites are the only official download sources:
 
-We **do not** provide mirrors or alternative download links. Please be cautious of other sources claiming to distribute *DX*.
+- :point_right: https://github.com/yell0wsuit/cuttherope-dx
+- :point_right: https://ctrhome.github.io/
 
-## How do I install it?
+We do not provide download mirrors or alternative download links.
 
-Download the latest release, extract the archive, then double-click on `CutTheRope-DX` to start the game.
+Other websites can distribute modified or unsafe files. Download the game only from an official source.
 
-If you need help extracting the .7z file, you can install 7-Zip from https://www.7-zip.org/.
+## How do I install the game?
+
+1. Download the latest release.
+2. Extract the archive.
+3. Double-click `CutTheRope-DX` to start the game.
+
+If your computer cannot extract the `.7z` file, install 7-Zip from https://www.7-zip.org/.
 
 ## Which operating systems are supported?
 
-Cut the Rope: DX officially supports these operating systems:
+_Cut the Rope: DX_ officially supports these operating systems:
 
-* Windows 10 and later versions
-* macOS 15 Sequoia and later versions on Apple silicon
-* Current versions of major Linux distributions, such as Ubuntu and Linux Mint
+- Windows 10 and later versions
+- macOS 15 Sequoia and later versions on Apple silicon
+- Current versions of major Linux distributions, such as Ubuntu and Linux Mint
 
-We do not provide support for older operating systems.
+We do not support older operating systems.
 
-The game is available only for 64-bit operating systems. We do not provide 32-bit builds because the build tools do not support 32-bit targets.
+The game supports only 64-bit operating systems. The build tools cannot create 32-bit versions.
 
-Use a 64-bit operating system where possible. Most software vendors have considered 32-bit platforms obsolete for many years.
+Use a 64-bit operating system. Most software vendors no longer support 32-bit platforms.
 
-## I found a bug. How do I report it?
+## How do I report a bug?
 
-You can report bugs by:
+Report a bug through one of these services:
 
-- Posting in the *Cut the Rope Home* [Discord server](https://discord.gg/2Qq5742SaP), or
-- Opening an issue on [GitHub](https://github.com/yell0wsuit/cuttherope-dx/issues)
+- Post a report in the _Cut the Rope Home_ [Discord server](https://discord.gg/2Qq5742SaP).
+- Open an issue on [GitHub](https://github.com/yell0wsuit/cuttherope-dx/issues).
 
-Please include:
+Include the following information:
 
-- Clear steps to reproduce the issue
-- Screenshots or video footage
-- Sample level data
+- Clear steps that reproduce the problem
+- Screenshots or a video
+- Sample level data, when applicable
 
-Reports without sufficient detail may be difficult to investigate.
+Provide enough information for the developers to reproduce the problem. The developers cannot investigate an incomplete report.
 
 ## Can I contribute to the project?
 
-Yes! Contributions are welcome, especially from those with C# experience. Please read the [CONTRIBUTING.md](https://github.com/yell0wsuit/cuttherope-dx/blob/main/CONTRIBUTING.md) before getting started.
+Yes. We welcome contributions, especially from developers with C# experience.
 
-## Can I open a PR to add custom Om Nom animations, candies, ropes, or other assets in *DX*?
+Before you contribute, read the [CONTRIBUTING.md](https://github.com/yell0wsuit/cuttherope-dx/blob/main/CONTRIBUTING.md) file.
 
-No. Custom or user-generated assets are out of scope for *Cut the Rope: DX*. For experimentation with custom content, please fork the project and make your own modifications.
+## Can I submit custom animations, candy, ropes, or other assets?
 
-## Can I open a PR to add custom mechanics in *DX*?
+No. _Cut the Rope: DX_ does not accept custom or user-created assets.
 
-No. *DX*'s goal is to preserve official *Cut the Rope* content and gameplay. Custom or unofficial mechanics are out of scope.
+To experiment with custom assets, create a fork of the project. Add your changes to that fork.
 
-Adding new mechanics would require coding work and agreement on what should or should not belong in *DX*, which can quickly become subjective. We recommend implementing custom mechanics in a fork instead.
+## Can I submit custom game mechanics?
 
-## Will you add new languages, or update ones that are missing or mistranslated?
+No. _Cut the Rope: DX_ preserves official _Cut the Rope_ content and gameplay.
 
-As of [PR #188](https://github.com/yell0wsuit/cuttherope-dx/pull/188), *DX* has added official languages from the mobile versions of *Cut the Rope*. However, some languages may still be missing newer *DX*-specific strings or need proofreading.
+The project does not accept custom or unofficial game mechanics. Decisions about unofficial mechanics can become subjective and difficult to maintain.
 
-Translation updates are handled through Crowdin:
+To create custom mechanics, create a fork of the project. Add your mechanics to that fork.
+
+## Can I add or update a translation?
+
+Yes. [PR #188](https://github.com/yell0wsuit/cuttherope-dx/pull/188) added official languages from the mobile versions of _Cut the Rope_.
+
+Some languages can have missing _DX_-specific text. Other languages can require corrections.
+
+Submit translation changes through Crowdin:
 
 https://crowdin.com/project/cuttherope-dx/
 
-We welcome volunteer support. Any new or updated translation must be completed, tested in-game, and properly proofread before it can be included.
+Before we include a translation, volunteers must complete these tasks:
 
-## Will you add custom key mappings, event toggles, or similar options?
+1. Translate all required text.
+2. Test the translation in the game.
+3. Check the translation for language errors.
+4. Correct all identified errors.
 
-Yes. A dedicated settings page is planned, but this feature is not a current priority.
+## Will you add custom key controls, event controls, or similar settings?
+
+Yes. We plan to add a separate settings page.
+
+This feature is not a current development priority.
 
 ## Will the game include a video section?
 
-Possibly. If YouTube embeds can be integrated cleanly, we may consider it. However, this is not part of the current roadmap.
+We might add a video section if the game can display YouTube videos correctly.
 
-## Will I be able to switch between *Cut the Rope* and *Cut the Rope: Experiments*?
+This feature is not a current development priority.
 
-We plan to add a "nested box" system that allows both games to be played as packs. Work has not started on this feature yet.
+## Will players be able to switch between _Cut the Rope_ and _Cut the Rope: Experiments_?
 
-## Can you add a custom level manager for testing levels?
+We plan to create a nested-box system. This system will provide both games as separate level packs.
 
-Yes, this is a planned idea, but it is not currently on the roadmap.
+This feature is not a current development priority.
 
-## Q&A for rope and candy same X position
+## Will you add a custom level manager?
 
-### Why setting rope and candy at the same X position make physics wonky?
+We plan to add a custom level manager for level testing.
 
-When they line up vertically, the rope starts as a perfectly straight vertical line. The physics engine has trouble figuring out which way the rope should swing—left or right—so it picks an arbitrary diagonal direction, conflicting with game's gravity and other physics.
-The solution is ***don't place the rope hook directly above or below the candy*** (same X position).
+This feature is not a current development priority.
 
-### Can it be fixed in the game code?
+In the meantime, use [Cut the Rope DX: Level Editor](https://github.com/yell0wsuit/ctrdx-editor) to test levels.
 
-Technically yes, but it's a tradeoff. The engine could use smarter fallbacks, but that adds complexity for an edge case that's trivially avoided by offsetting the X position a few pixels. It's what 1_1.xml literally does.
+## Rope and candy alignment
 
-```
+### Why does the physics behave incorrectly when the rope and candy have the same X-coordinate?
+
+When the objects have the same X-coordinate, the rope starts as a straight vertical line.
+
+The physics engine cannot determine whether the rope should move left or right. It selects one diagonal direction.
+
+This direction can conflict with gravity and other physics calculations.
+
+Therefore, do not place the rope hook directly above or below the candy. Move one object a few pixels horizontally.
+
+### Can the game code correct this behavior?
+
+Yes, but the correction would add complexity for a situation that level designers can easily avoid.
+
+The game could select a predefined direction when the rope is vertical. However, the selected direction could produce unexpected movement.
+
+Offset the X-coordinate by at least one pixel. The original `1_1.xml` level uses this method:
+
+```xml
 <candy x="158" ... />
 <grab x="159" ... />
 ```
 
-## About other CTR games in DX
+## Content from other _Cut the Rope_ games
 
-### Will _Time Travel_ content be included in DX?
+### Will _Cut the Rope: Time Travel_ content be included?
 
-Yes. Thanks to [PR #233](https://github.com/yell0wsuit/cuttherope-dx/pull/233), you can now have 2+ candies in DX, which makes it possible to build levels with 2 Om Noms and 2 candies.
+Yes. [PR #233](https://github.com/yell0wsuit/cuttherope-dx/pull/233) added support for two or more candies.
 
-For PC physics, we use the physics from the web version of *Cut the Rope: Time Travel*. For mobile physics, we use the mobile version.
+This support permits levels with two Om Noms and two candies.
 
-We plan to port more objects from the mobile version of *Time Travel* soon.
+The PC physics mode uses physics from the web version of _Cut the Rope: Time Travel_. The mobile physics mode uses the mobile version.
 
-### What about _Cut the Rope: Magic_ and _Cut the Rope 2_ in DX?
+We plan to add more objects from the mobile version of _Time Travel_.
 
-Don't even think about it. These games look like *Cut the Rope*, but under the hood they are fundamentally different games, and that difference is the whole problem. *Cut the Rope 2* and *Cut the Rope: Magic* use [Box2D](https://box2d.org/), a completely different physics engine from the original *Cut the Rope* engine that DX is built on. As a result, none of their physics-related systems could simply be carried over. Bringing either game to DX would require rebuilding most of its gameplay and physics from scratch—effectively creating a new version of the game.
+### Will you add _Cut the Rope 2_ or _Cut the Rope: Magic_ content?
+
+No. These games use systems that differ substantially from the original _Cut the Rope_.
+
+_Cut the Rope: DX_ extends the custom physics engine from the original game. _Cut the Rope 2_ uses the [Box2D](https://box2d.org/) physics engine.
+
+The two engines calculate ropes, gravity, candy movement, and collisions differently. Their physics systems cannot share code directly.
+
+A faithful implementation would require developers to recreate most gameplay and physics systems. This work would create a separate game instead of an extension.
+
+_Cut the Rope: Magic_ also uses different gameplay systems and project structures. Therefore, the project will not add either game.
 
 <details>
-<summary><strong>Click to see detailed reasons</strong></summary>
+<summary><strong>Detailed explanation</strong></summary>
 
-Every <em>Cut the Rope</em> game needs a "physics engine"—the invisible math that decides how the rope swings, how the candy falls, and how everything bumps into everything else. The original <em>Cut the Rope</em> uses a small, custom-made physics engine that ZeptoLab wrote by hand specifically for that game. DX is an expansion of that engine.
+A physics engine calculates rope movement, candy movement, gravity, and collisions.
 
-<em>Cut the Rope 2</em> threw that engine out and rebuilt the game on top of a completely different, general-purpose physics engine using [Box2D](https://box2d.org/). The ropes, the candy, gravity, collisions—none of it is calculated the same way anymore. It's a bit like two cars that look similar from the outside but one runs on electricity and the other on gasoline: you can't just unbolt the engine from one and drop it into the other. There are no shared parts to copy over.
+ZeptoLab created a small custom physics engine for the original _Cut the Rope_. The developers designed it specifically for that game.
 
-So "porting CTR2 into DX" isn't a matter of extra effort—there is essentially nothing physics-related that can be reused. Recreating <em>Cut the Rope 2</em> properly would mean building a brand-new game from scratch, not extending DX. DX is, and will remain, the faithful expansion of the original <em>Cut the Rope</em>. The same reasoning applies to <em>Cut the Rope: Magic</em>, whose mechanics and structure are likewise built for a different game.
+_Cut the Rope: DX_ extends this custom engine.
 
-"But DX already has some CTR2-style finger-trace effects!" Well, hate to break it to you, but those are purely cosmetic visual trails — perfectly safe to recreate. They're not gameplay mechanics at all!
+_Cut the Rope 2_ uses Box2D, which is a separate general-purpose physics engine. Box2D performs physics calculations differently from the original engine.
+
+Developers cannot copy the physics systems from _Cut the Rope 2_ into _DX_. They would need to recreate most of the game.
+
+Some _DX_ effects resemble effects from _Cut the Rope 2_. These effects are visual only and do not change gameplay.
+
+The same limitations apply to _Cut the Rope: Magic_.
+
 </details>
 
-## Are there any plans to add Superpowers and Magnet power-ups in *Cut the Rope: DX*?
+## Will you add the Superpowers and Magnet power-ups?
 
-No. These features are designed to be unlocked through real-money purchases or ads, while *Cut the Rope: DX* is a strictly **non-profit project**. Including paid power-ups could put the project at risk of being viewed as commercial competition, which may invite legal action from ZeptoLab. Additionally, power-ups fundamentally change the gameplay and reduce the original challenge and fun. For these reasons, power-ups ***will never be added*** to DX.
+No. ZeptoLab designed these power-ups for access through ads or purchases.
 
-## What is the estimated time of arrival (ETA) for this feature/fix? I can’t wait for it to be merged!
+_Cut the Rope: DX_ is a non-profit project. Similar paid features could create legal concerns about competition with ZeptoLab products.
 
-We generally avoid giving ETAs for specific features or bug fixes, as it can feel like setting a deadline that we must meet. This project is developed by volunteers in their spare time, so we ask for your patience.
+The power-ups would also change the original game balance and reduce the intended challenge.
 
-If you would like to try a new feature or fix before it is merged into the main branch, we have also written a guide on how to build the game yourself:
+For these reasons, the project will not add the Superpowers or Magnet power-ups.
+
+## When will you complete a feature or correction?
+
+We do not usually provide estimated completion dates for individual features or corrections.
+
+The project depends on volunteers who contribute during their available time. An estimated date can create an obligation that volunteers cannot meet.
+
+To test an unfinished feature or correction, compile the relevant development version.
+
+Use this guide:
+
 https://github.com/yell0wsuit/cuttherope-dx/wiki/How-to-compile-the-game-from-source
 
-## Are there any plans to release *Cut the Rope: DX* on Android or iOS?
+## Will you release _Cut the Rope: DX_ on Android or iOS?
 
-No. *Cut the Rope: DX* has been created as an enhancement of the original PC version and is intended to remain a PC-focused project. **It was never meant to be a replacement for ZeptoLab's official mobile releases, and it will not become one.**
+No. _Cut the Rope: DX_ enhances the original PC version and remains a PC-focused project.
 
-Releasing *DX* on mobile platforms could be viewed as direct competition with ZeptoLab's official mobile releases, which could create legal concerns for the project. For these reasons, *DX* will ***not*** be released on Android or iOS.
+The project does not replace ZeptoLab mobile games.
+
+A mobile release could compete directly with official ZeptoLab products. This competition could create legal risks for the project.
+
+For these reasons, the project will not release _Cut the Rope: DX_ on Android or iOS.
