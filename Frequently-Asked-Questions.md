@@ -42,9 +42,7 @@ _Cut the Rope: DX_ officially supports these operating systems:
 
 We do not support older operating systems.
 
-The game supports only 64-bit operating systems. The build tools cannot create 32-bit versions.
-
-Use a 64-bit operating system. Most software vendors no longer support 32-bit platforms.
+The game supports only 64-bit operating systems. The build tools cannot create 32-bit versions, and most software vendors no longer support 32-bit platforms.
 
 ## How do I report a bug?
 
