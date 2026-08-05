@@ -30,11 +30,13 @@ The following operating systems are officially supported:
 
 - Windows 10 and later
 - macOS 15+ (Sequoia), Apple Silicon chip
-- The latest version of major Linux distributions (Ubuntu, Linux Mint, etc.)
+- Current versions of major Linux distributions, such as Ubuntu and Linux Mint
 
-Old operating systems are not, and will not be officially supported.
+Older operating systems are not officially supported and will not receive official support in the future.
 
-The game is available only for **64-bit operating systems**. 32-bit systems are not supported, as the tools used to build _DX_ do not provide 32-bit targets. We also strongly recommend upgrading to a 64-bit system if possible, since 32-bit platforms have been considered deprecated for many years.
+The game is available only for 64-bit operating systems. 32-bit systems are not supported and will not be considered, because the tools used to build DX do not provide 32-bit targets.
+
+We strongly recommend upgrading to a 64-bit system where possible, as 32-bit platforms have been considered obsolete for many years.
 
 ## I found a bug. How do I report it?
 
