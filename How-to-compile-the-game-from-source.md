@@ -1,90 +1,117 @@
-This is a **beginner-friendly guide** to help you build *Cut the Rope: DX* from source.
+This guide explains how to build *Cut the Rope: DX* from the source code.
 
-It walks you through cloning the repository, setting up the required tools, and compiling the game step by step.
+You will download the source code, install the required tools, and build the game.
 
-No prior experience with .NET or GitHub is required—just some patience and disk space 💾.
+You do not need experience with .NET or GitHub.
 
 > [!NOTE]
-> We do not provide support for custom builds. If you choose to build from source, you are on your own.
-> 
-> Support is only provided for **official builds** from **GitHub Releases**.
+> We do not support custom builds.
+>
+> We provide support only for official builds from [GitHub Releases](https://github.com/yell0wsuit/cuttherope-dx/releases).
 
-## Guides
+## Prerequisites
 
-### Prerequisites
+Before you start, make sure that you have the following items:
 
-- 💾 At least **5-10 GB** of free storage
-- ⏳ **30+ minutes** of your time
-- Install **GitHub Desktop**: <https://desktop.github.com/download/>
-- Install the **.NET SDK**: <https://dotnet.microsoft.com/en-us/download>
+- At least **10 GB** of free storage.
+- At least **30 minutes** to complete the procedure.
+- [GitHub Desktop](https://desktop.github.com/download/).
+- The [.NET SDK](https://dotnet.microsoft.com/en-us/download).
 
-### Getting the source code
+The repository can require a newer .NET SDK than the version on your computer.
 
-- Go to the repository: <https://github.com/yell0wsuit/cuttherope-dx/>
-- Click the green **“Code”** button, then select **“Open with GitHub Desktop”**.
+Before you build the game, update the .NET SDK to the latest available version.
 
-    <img width="50%" alt="Code and Open with GitHub Desktop location" src="https://github.com/user-attachments/assets/450d84b6-1a83-479a-bb03-876ed408333a" />
+## Get the source code
 
-- If your browser asks *“This site is trying to open GitHub Desktop”*, click **Open**.
+1. Go to the [Cut the Rope: DX repository](https://github.com/yell0wsuit/cuttherope-dx/).
 
-    <img width="50%" alt="Browser prompt" src="https://github.com/user-attachments/assets/a0e209fa-95c7-4e37-9999-8a7f69f380cd" />
+2. Select the green **Code** button.
 
-- GitHub Desktop will open and prompt you to choose a location to clone the repository.
-  Select any folder you like, then click **Clone**.
+3. Select **Open with GitHub Desktop**.
 
-    <img width="50%" alt="Clone dialog" src="https://github.com/user-attachments/assets/495a19f3-3fef-43d5-a5ca-1879a4c7b1e4" />
+   <img width="50%" alt="Location of the Code button and Open with GitHub Desktop option" src="https://github.com/user-attachments/assets/450d84b6-1a83-479a-bb03-876ed408333a" />
 
-- The cloning process may take a while, depending on your Internet speed.
+4. If the browser asks for permission, select **Open**.
 
-    <img width="50%" alt="Cloning process" src="https://github.com/user-attachments/assets/cfcc891b-8999-4f3d-b209-d41c00881fc9" />
+   <img width="50%" alt="Browser permission message" src="https://github.com/user-attachments/assets/a0e209fa-95c7-4e37-9999-8a7f69f380cd" />
 
-- Once cloning is complete, you should see the repository listed in GitHub Desktop.
+5. In GitHub Desktop, select a folder for the repository.
 
-    <img width="55%" alt="Repository cloned" src="https://github.com/user-attachments/assets/7a63cc23-1700-45fb-adbd-18f18e9751f2" />
+6. Select **Clone**.
 
-### Compiling the game
+   <img width="50%" alt="Repository clone dialog" src="https://github.com/user-attachments/assets/495a19f3-3fef-43d5-a5ca-1879a4c7b1e4" />
 
-- In GitHub Desktop, right-click **“Current repository”** and select the option under **“View on GitHub”**:
+7. Wait for GitHub Desktop to download the repository.
 
-    - **Windows**: *Open in Command Prompt* or *Open in Terminal*
-    - **macOS**: *Open in Terminal*
+   The download time depends on your Internet connection.
 
-    <img width="50%" alt="Open in Terminal location" src="https://github.com/user-attachments/assets/0631378f-f233-461a-b5ab-9974397fc41c" />
+   <img width="50%" alt="Repository download process" src="https://github.com/user-attachments/assets/cfcc891b-8999-4f3d-b209-d41c00881fc9" />
 
-- A terminal window will open. Run the following command:
+8. Make sure that GitHub Desktop shows the repository.
 
-    ```bash
-    dotnet build -f net10.0
-    ```
+   <img width="55%" alt="Downloaded repository in GitHub Desktop" src="https://github.com/user-attachments/assets/7a63cc23-1700-45fb-adbd-18f18e9751f2" />
 
-- The first build may take some time. Wait until you see **“Build succeeded”**.
+## Build the game
 
-    <img width="50%" alt="Build command in terminal window" src="https://github.com/user-attachments/assets/1e693f95-657e-43db-bca5-2b032ecc8467" />
+1. In GitHub Desktop, right-click **Current repository**.
 
-- Return to GitHub Desktop, right-click **“Current repository”**, and select **“Show/Reveal in …”**:
+2. Select the applicable terminal option:
 
-    - **Windows**: *Show in Explorer*
-    - **macOS**: *Reveal in Finder*
+   - On Windows, select **Open in Command Prompt** or **Open in Terminal**.
+   - On macOS, select **Open in Terminal**.
 
-- Navigate through the following folders:
+   <img width="50%" alt="Location of the terminal option" src="https://github.com/user-attachments/assets/0631378f-f233-461a-b5ab-9974397fc41c" />
 
-    ```
-    CutTheRope > bin > Debug > net10.0
-    ```
+3. In the terminal, enter this command:
 
-- You will find the **CutTheRope-DX executable** ready to run 🎉
+   ```bash
+   dotnet build -f net10.0
+   ```
 
-## Testing new features
+4. Wait for the build process to finish.
 
-To try out features that are still in development, click **“Current branch”** and select any branch listed under **“Recent branches”** or **“Other branches”**.
+5. Make sure that the terminal shows **Build succeeded**.
 
-<img width="50%" alt="Branch switching" src="https://github.com/user-attachments/assets/67a7606f-236f-4704-bc85-8c8a54030622" />
+   The first build can take more time than later builds.
 
-After switching branches, rebuild the game by following the **“Compiling the game”** section.
+   <img width="50%" alt="Successful build in the terminal" src="https://github.com/user-attachments/assets/1e693f95-657e-43db-bca5-2b032ecc8467" />
 
-## Updating the source
+6. Return to GitHub Desktop.
 
-When new commits are pushed to the repository, the **“Fetch origin”** button will change to **“Pull origin”**.
-Click it to download the latest updates.
+7. Right-click **Current repository**.
 
-You can also click **“Fetch origin”** manually at any time to check for new changes.
+8. Select the applicable folder option:
+
+   * On Windows, select **Show in Explorer**.
+   * On macOS, select **Reveal in Finder**.
+
+9. Open these folders in the specified order:
+
+   ```text
+   CutTheRope > bin > Debug > net10.0
+   ```
+
+10. Run the **CutTheRope-DX** executable.
+
+## Test features in development
+
+Features in development can contain errors or incomplete functions.
+
+1. In GitHub Desktop, select **Current branch**.
+
+2. Select a branch from **Recent branches** or **Other branches**.
+
+   <img width="50%" alt="Branch selection in GitHub Desktop" src="https://github.com/user-attachments/assets/67a7606f-236f-4704-bc85-8c8a54030622" />
+
+3. Wait for GitHub Desktop to change the branch.
+
+4. Complete the steps in the **Build the game** section.
+
+## Update the source code
+
+When updates are available, GitHub Desktop changes **Fetch origin** to **Pull origin**.
+
+Select **Pull origin** to download the updates.
+
+To check for updates manually, select **Fetch origin**.
