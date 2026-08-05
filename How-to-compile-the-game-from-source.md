@@ -18,9 +18,10 @@ Before you start, make sure that you have the following items:
 - [GitHub Desktop](https://desktop.github.com/download/).
 - The [.NET SDK](https://dotnet.microsoft.com/en-us/download).
 
-The repository can require a newer .NET SDK than the version on your computer.
-
-Before you build the game, update the .NET SDK to the latest available version.
+> [!Important]
+> The repository can require a newer .NET SDK than the version on your computer.
+> 
+> Before you build the game, update the .NET SDK to the latest available version.
 
 ## Get the source code
 
