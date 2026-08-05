@@ -7,7 +7,7 @@ ZeptoLab developed the original game. The _DX_ project improves the original cod
 The project is part of the _[Cut the Rope Home](https://ctrhome.github.io/)_ fan project. @yell0wsuit leads the project.
 
 > [!NOTE]
-> ZeptoLab does not sponsor, approve, or support this project.
+> ZeptoLab does not sponsor or support this project.
 >
 > ZeptoLab owns all rights to the original game and its assets.
 
