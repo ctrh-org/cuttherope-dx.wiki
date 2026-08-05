@@ -26,17 +26,17 @@ If you need help extracting the .7z file, you can install 7-Zip from https://www
 
 ## Which operating systems are supported?
 
-The following operating systems are officially supported:
+Cut the Rope: DX officially supports these operating systems:
 
-- Windows 10 and later
-- macOS 15+ (Sequoia), Apple Silicon chip
-- Current versions of major Linux distributions, such as Ubuntu and Linux Mint
+* Windows 10 and later versions
+* macOS 15 Sequoia and later versions on Apple silicon
+* Current versions of major Linux distributions, such as Ubuntu and Linux Mint
 
-Older operating systems are not officially supported and will not receive official support in the future.
+We do not provide support for older operating systems.
 
-The game is available only for 64-bit operating systems. 32-bit systems are not supported and will not be considered, because the tools used to build DX do not provide 32-bit targets.
+The game is available only for 64-bit operating systems. We do not provide 32-bit builds because the build tools do not support 32-bit targets.
 
-We strongly recommend upgrading to a 64-bit system where possible, as 32-bit platforms have been considered obsolete for many years.
+Use a 64-bit operating system where possible. Most software vendors have considered 32-bit platforms obsolete for many years.
 
 ## I found a bug. How do I report it?
 
