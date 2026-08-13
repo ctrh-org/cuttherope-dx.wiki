@@ -67,7 +67,7 @@ Before you start, make sure that you have the following items:
 3. In the terminal, enter this command:
 
    ```bash
-   dotnet build -f net10.0
+   dotnet build
    ```
 
 4. Wait for the build process to finish.
