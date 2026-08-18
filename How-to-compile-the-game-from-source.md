@@ -67,6 +67,7 @@ Before you start, make sure that you have the following items:
 3. In the terminal, enter this command:
 
    ```bash
+   dotnet workload install wasm-tools
    dotnet build
    ```
 
@@ -90,7 +91,7 @@ Before you start, make sure that you have the following items:
 9. Open these folders in the specified order:
 
    ```text
-   CutTheRope > bin > Debug > net10.0
+   src > CutTheRopeDX.Desktop > bin > Debug > net10.0
    ```
 
 10. Run the **CutTheRope-DX** executable.
