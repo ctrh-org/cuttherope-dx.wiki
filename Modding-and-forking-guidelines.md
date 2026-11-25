@@ -20,13 +20,15 @@ We encourage modders to explore new ideas and create experiences that offer some
 
 ## No harmful or inappropriate content
 
+Cut the Rope is a family-friendly franchise, and we encourage DX-based projects to respect that identity.
+
 You may not add harmful, grotesque, or controversial content, including but not limited to:
 
 - NSFW or sexual content
 - Self-harm or suicide themes
-- Terrorism
-- Violence
-- Sensitive topics
+- Terrorist or extremist propaganda
+- Excessive or graphic violence
+- Hateful, discriminatory, or deliberately offensive content
 
 Please keep your projects safe, respectful, and enjoyable for everyone. Creativity is welcome, just make sure it’s appropriate for the broader community.
 
