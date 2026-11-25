@@ -64,7 +64,7 @@ Before you start, make sure that you have the following items:
 
    <img width="50%" alt="Location of the terminal option" src="https://github.com/user-attachments/assets/0631378f-f233-461a-b5ab-9974397fc41c" />
 
-3. In the terminal, enter this command:
+3. In the terminal, enter these commands, one at a time:
 
    ```bash
    dotnet workload install wasm-tools
