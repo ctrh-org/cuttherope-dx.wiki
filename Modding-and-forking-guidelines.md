@@ -30,8 +30,10 @@ You may not add harmful, grotesque, or controversial content, including but not 
 
 Please keep your projects safe, respectful, and enjoyable for everyone. Creativity is welcome, just make sure it’s appropriate for the broader community.
 
-## No community alienation
+## Respect the community
 
-We do not support DX derivatives that aim to divide or alienate the community. If your goal is to promote your version as “DX but better” in a way that pulls people away from the original project, that goes against the spirit of what we’re building here.
+We welcome independent projects, constructive criticism, alternative design choices, and improvements to DX.
 
-We encourage creativity and experimentation, just not in a way that creates rivalry or unnecessary division within the DX community.
+However, we do not support derivatives that deliberately seek to undermine the original project, antagonize its contributors, or create unnecessary hostility and division within the community.
+
+We believe that creativity and collaboration benefit everyone. Modding should be an opportunity to explore new possibilities, rather than a means of fostering hostility or rivalry.
