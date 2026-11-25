@@ -8,6 +8,14 @@ Please note that these guidelines may evolve as the project develops. Be sure to
 
 Any mod or fork based on DX must clearly credit the original project and/or team. You may not use DX as a foundation and then attempt to remove, hide, or disassociate our work from it.
 
+## Transformative, and be creative
+
+While we appreciate your enthusiasm for modding, please keep in mind that your mod must be transformative in nature, introducing substantial and meaningful changes to the original experience. Minor cosmetic changes or the removal of existing content alone do not meet this requirement.
+
+Furthermore, your mod should demonstrate creativity and originality, rather than simply replicating existing mods or features that are already available or under development for DX.
+
+We encourage modders to explore new ideas and create experiences that offer something distinct from the original project.
+
 ## No harmful or inappropriate content
 
 You may not add harmful, grotesque, or controversial content, including but not limited to:
