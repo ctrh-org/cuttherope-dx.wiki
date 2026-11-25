@@ -14,6 +14,8 @@ While we appreciate your enthusiasm for modding, please keep in mind that your m
 
 Furthermore, your mod should demonstrate creativity and originality, rather than simply replicating existing mods or features that are already available or under development for DX.
 
+If your ideas involve improvements, fixes, or features that could benefit DX itself, we encourage you to contribute directly to the upstream project through pull requests or discuss your proposals with the development team. This allows the wider community to benefit from your contributions while avoiding unnecessary duplication of development efforts.
+
 We encourage modders to explore new ideas and create experiences that offer something distinct from the original project.
 
 ## No harmful or inappropriate content
