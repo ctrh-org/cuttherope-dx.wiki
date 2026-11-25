@@ -6,7 +6,7 @@ Please note that these guidelines may evolve as the project develops. Be sure to
 
 ## Proper credit is required
 
-Any mod or fork based on DX must clearly credit the original project and/or team. You may not use DX as a foundation and then attempt to remove, hide, or disassociate our work from it.
+Any mod or fork based on DX must clearly acknowledge the original project and the Cut the Rope Home team. You should not attempt to conceal the origins of your project, misrepresent our work as your own, or remove required attribution.
 
 ## Transformative, and be creative
 
